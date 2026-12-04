@@ -1,5 +1,3 @@
-
-
 <div align="center">
 
 &#x20; <img src="profile.gif" alt="Andres Gutierrez · profile" width="100%" />
@@ -12,29 +10,17 @@
 
 
 
-<table align="center" width="100%">
+<div align="center">
 
-&#x20; <tr>
+&#x20; <img src="https://skillicons.dev/icons?i=react,html,css,js,ts,java,cs,dotnet,aws,mysql,mongodb\&amp;perline=11" alt="Tech stack" />
 
-&#x20;   <td align="center">
+&#x20; <br />
 
-&#x20;     <img src="https://skillicons.dev/icons?i=react,html,css,js,ts,java,cs,dotnet,aws,mysql,mongodb\&perline=11" alt="Tech stack" />
+&#x20; <br />
 
-&#x20;   </td>
+&#x20; <img src="badges-tools.gif" height="34" alt="Git, GitHub, Adobe, Notion" />
 
-&#x20; </tr>
-
-&#x20; <tr>
-
-&#x20;   <td align="center">
-
-&#x20;     <img src="badges-tools.gif" height="34" alt="Git, GitHub, Adobe, Notion" />
-
-&#x20;   </td>
-
-&#x20; </tr>
-
-</table>
+</div>
 
 
 
@@ -42,25 +28,13 @@
 
 
 
-<table align="center" width="100%">
+<p align="center">
 
-&#x20; <tr>
+&#x20; <img src="skills.gif" width="49%" alt="Skill radar" />
 
-&#x20;   <td align="center" width="50%">
+&#x20; <img src="languages.gif" width="49%" alt="Language stack" />
 
-&#x20;     <img src="skills.gif" width="100%" alt="Skill radar" />
-
-&#x20;   </td>
-
-&#x20;   <td align="center" width="50%">
-
-&#x20;     <img src="languages.gif" width="100%" alt="Language stack" />
-
-&#x20;   </td>
-
-&#x20; </tr>
-
-</table>
+</p>
 
 
 
@@ -68,33 +42,23 @@
 
 
 
-<table align="center">
+<p align="center">
 
-&#x20; <tr>
+&#x20; <a href="https://instagram.com/felipegtz23">
 
-&#x20;   <td align="center">
+&#x20;   <img src="badge-instagram.gif" height="34" alt="Instagram" />
 
-&#x20;     <a href="https://instagram.com/felipegtz23">
+&#x20; </a>
 
-&#x20;       <img src="badge-instagram.gif" height="34" alt="Instagram" />
+&#x20; \&nbsp;\&nbsp;
 
-&#x20;     </a>
+&#x20; <a href="mailto:andresgutierrezdeveloper@gmail.com">
 
-&#x20;   </td>
+&#x20;   <img src="badge-gmail.gif" height="34" alt="Gmail" />
 
-&#x20;   <td align="center">
+&#x20; </a>
 
-&#x20;     <a href="mailto:andresgutierrezdeveloper@gmail.com">
-
-&#x20;       <img src="badge-gmail.gif" height="34" alt="Gmail" />
-
-&#x20;     </a>
-
-&#x20;   </td>
-
-&#x20; </tr>
-
-</table>
+</p>
 
 
 
@@ -103,6 +67,4 @@
 &#x20; <img height="170" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJjODAzbGpoZWVpcXZzamowOHAxbTI0cmxpNG90ejF4anRsaW0xYiZlcD15MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11KzOet1ElBDz2/giphy.gif" alt="Cowboy Bebop" />
 
 </div>
-
-
 
