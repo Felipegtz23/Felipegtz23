@@ -8,7 +8,7 @@
 
 <p align="center"><img src="title-signals.svg" alt="Signals"></p>
 
-<p align="center"><img src="skills.gif" width="30%" alt="Skill radar"> <img src="languages.gif" width="48%" alt="Language stack"></p>
+<p align="center"><img src="skills.gif" width="48%" alt="Skill radar"> <img src="languages.gif" width="48%" alt="Language stack"></p>
 
 <p align="center"><img src="title-connect.svg" alt="Connect"></p>
 
