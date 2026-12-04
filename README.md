@@ -10,17 +10,19 @@
 
 
 
-<div align="center">
+<p align="center">
 
-&#x20; <img src="https://skillicons.dev/icons?i=react,html,css,js,ts,java,cs,dotnet,aws,mysql,mongodb\&amp;perline=11" alt="Tech stack" />
+&#x20; <img src="https://skillicons.dev/icons?i=react,html,css,js,ts,java,cs,dotnet,aws,mysql,mongodb\&perline=11" alt="Tech stack" />
 
-&#x20; <br />
+</p>
 
-&#x20; <br />
+
+
+<p align="center">
 
 &#x20; <img src="badges-tools.gif" height="34" alt="Git, GitHub, Adobe, Notion" />
 
-</div>
+</p>
 
 
 
@@ -44,19 +46,11 @@
 
 <p align="center">
 
-&#x20; <a href="https://instagram.com/felipegtz23">
+&#x20; <a href="https://instagram.com/felipegtz23"><img src="badge-instagram.gif" height="34" alt="Instagram" /></a>
 
-&#x20;   <img src="badge-instagram.gif" height="34" alt="Instagram" />
+&#x20; \&nbsp;\&nbsp;\&nbsp;\&nbsp;
 
-&#x20; </a>
-
-&#x20; \&nbsp;\&nbsp;
-
-&#x20; <a href="mailto:andresgutierrezdeveloper@gmail.com">
-
-&#x20;   <img src="badge-gmail.gif" height="34" alt="Gmail" />
-
-&#x20; </a>
+&#x20; <a href="mailto:andresgutierrezdeveloper@gmail.com"><img src="badge-gmail.gif" height="34" alt="Gmail" /></a>
 
 </p>
 
