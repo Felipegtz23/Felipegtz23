@@ -1,16 +1,12 @@
 <div align="center">
 
-
-
 <img src="profile.gif" alt="Andres Gutierrez · profile" width="100%" />
-
-
 
 </div>
 
 
 
-\### Technologies
+<h2 align="center">Stack</h2>
 
 
 
@@ -22,10 +18,6 @@
 
 
 
-\### Tools
-
-
-
 <p align="center">
 
 &#x20; <img src="badges-tools.gif" height="34" alt="Git, GitHub, Adobe, Notion" />
@@ -34,7 +26,7 @@
 
 
 
-\### Signals
+<h2 align="center">Signals</h2>
 
 
 
@@ -48,7 +40,7 @@
 
 
 
-\### Contact
+<h2 align="center">Connect</h2>
 
 
 
