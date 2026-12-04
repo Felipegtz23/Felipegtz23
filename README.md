@@ -8,7 +8,7 @@
 
 
 
-<h2 align="center">Stack</h2>
+<h1 align="left">Stack</h1>
 
 
 
@@ -28,21 +28,21 @@
 
 
 
-<h2 align="center">Signals</h2>
+<h1 align="left">Signals</h1>
 
 
 
-<p align="center">
+<div align="center">
 
-&#x20; <img src="skills.gif" width="49%" alt="Skill radar" />
+&#x20; <img src="skills.gif" width="49%" alt="Skill radar" style="display:inline-block; vertical-align:top;" />
 
-&#x20; <img src="languages.gif" width="49%" alt="Language stack" />
+&#x20; <img src="languages.gif" width="49%" alt="Language stack" style="display:inline-block; vertical-align:top;" />
 
-</p>
+</div>
 
 
 
-<h2 align="center">Connect</h2>
+<h1 align="left">Connect</h1>
 
 
 
