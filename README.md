@@ -10,7 +10,6 @@
 
 
 
-<p align="center"><img src="badges-tools.gif" height="34" alt="Git, GitHub, Adobe, Notion"></p>
 
 
 
@@ -26,7 +25,6 @@
 
 
 
-<p align="center"><a href="https://instagram.com/felipegtz23"><img src="badge-instagram.gif" height="34" alt="Instagram"></a> <a href="mailto:andresgutierrezdeveloper@gmail.com"><img src="badge-gmail.gif" height="34" alt="Gmail"></a></p>
 
 
 
