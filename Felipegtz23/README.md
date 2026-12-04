@@ -1,0 +1,15 @@
+<div align="center"><img src="profile.gif" alt="Andres Gutierrez · profile" width="100%"></div>
+
+<p align="center"><img src="title-stack.svg" alt="Stack"></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=react,html,css,js,ts,java,cs,dotnet,aws,mysql,mongodb" alt="Tech stack"></p>
+
+<p align="center"><img src="title-signals.svg" alt="Signals"></p>
+
+<p align="center"><img src="skills.gif" width="48%" alt="Skill radar"> <img src="languages.gif" width="48%" alt="Language stack"></p>
+
+<p align="center"><img src="title-connect.svg" alt="Connect"></p>
+
+<p align="center"><img src="title-beyond.svg" alt="Beyond The Code"></p>
+
+<p align="center"><img height="170" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJjODAzbGpoZWVpcXZzamowOHAxbTI0cmxpNG90ejF4anRsaW0xYiZlcD15MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11KzOet1ElBDz2/giphy.gif" alt="Cowboy Bebop"></p>
