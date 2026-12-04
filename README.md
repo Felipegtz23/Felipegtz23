@@ -8,11 +8,11 @@
 
 <p align="center"><img src="title-signals.svg" alt="Signals"></p>
 
-<p align="center"><img src="skills.gif" width="30%" alt="Skill radar"> <img src="languages.gif" width="30%" alt="Language stack"></p>
+<p align="center"><img src="skills.gif" width="48%" alt="Skill radar"> <img src="languages.gif" width="48%" alt="Language stack"></p>
 
 <p align="center"><img src="title-connect.svg" alt="Connect"></p>
 
 <p align="center"><img src="badge-gmail.svg" alt="Gmail"> <img src="badge-instagram.svg" alt="Instagram"></p>
 
 
-<p align="center"><img height="170" src="cowboy.gif" alt="Cowboy Bebop"></p>
+<p align="center"><img height="220" src="cowboy.gif" alt="Cowboy Bebop"></p>
