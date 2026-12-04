@@ -1,6 +1,8 @@
+
+
 <div align="center">
 
-<img src="profile.gif" alt="Andres Gutierrez · profile" width="100%" />
+&#x20; <img src="profile.gif" alt="Andres Gutierrez · profile" width="100%" />
 
 </div>
 
@@ -59,4 +61,6 @@
 &#x20; <img height="170" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJjODAzbGpoZWVpcXZzamowOHAxbTI0cmxpNG90ejF4anRsaW0xYiZlcD15MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11KzOet1ElBDz2/giphy.gif" alt="Cowboy Bebop" />
 
 </p>
+
+
 
