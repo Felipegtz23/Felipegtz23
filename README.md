@@ -12,7 +12,7 @@
 
 <p align="center">
 
-&#x20; <img src="https://skillicons.dev/icons?i=react,html,css,js,ts,java,cs,dotnet,aws,mysql,mongodb\&perline=11" alt="Tech stack" />
+&#x20; <img src="https://skillicons.dev/icons?i=react,html,css,js,ts,java,cs,dotnet,aws,mysql\&perline=11" alt="Tech stack" />
 
 </p>
 
@@ -32,9 +32,9 @@
 
 <p align="center">
 
-&#x20; <img src="skills.gif" width="49%" alt="Skill radar" />
+&#x20; <img src="skills.gif" width="48%" alt="Skill radar" />
 
-&#x20; <img src="languages.gif" width="49%" alt="Language stack" />
+&#x20; <img src="languages.gif" width="48%" alt="Language stack" />
 
 </p>
 
@@ -46,9 +46,7 @@
 
 <p align="center">
 
-&#x20; <a href="https://instagram.com/felipegtz23"><img src="badge-instagram.gif" height="34" alt="Instagram" /></a>
-
-&#x20; \&nbsp;\&nbsp;\&nbsp;\&nbsp;
+&#x20; <a href="https://instagram.com/felipegtz23"><img src="badge-instagram.gif" height="34" alt="Instagram" /></a>\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;
 
 &#x20; <a href="mailto:andresgutierrezdeveloper@gmail.com"><img src="badge-gmail.gif" height="34" alt="Gmail" /></a>
 
