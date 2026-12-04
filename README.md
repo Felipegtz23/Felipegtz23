@@ -1,33 +1,24 @@
 <div align="center">
 
-<img src="profile.gif" alt="Andres Gutierrez · profile" width="100%" />
+<img src="profile.gif" alt="Andres Gutierrez · Software Engineer" width="100%" />
 
 </div>
 
-<p align="center"><img src="title-stack.svg" width="100%" alt="Stack" /></p>
+<p align="center"><img src="title-stack.gif" width="100%" alt="Stack" /></p>
+
+<p align="center"><img src="stack.gif" width="100%" alt="JavaScript, TypeScript, React, Next.js, Node.js, Java, Docker, DevOps Foundations" /></p>
+
+<p align="center"><img src="title-signals.gif" width="100%" alt="Signals" /></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,js,ts,java,cs,dotnet,aws,mysql,mongodb&perline=11" alt="Tech stack" />
+  <img src="skills.gif" width="49%" alt="Skills: Frontend 85, System Design 80, UI/UX 70, Databases 60, Backend 55 (learning), Cloud / AWS 40 (learning)" />
+  <img src="languages.gif" width="49%" alt="Languages: TypeScript 85, C# 80, JavaScript 75, SQL 60, Java 55" />
 </p>
 
-<p align="center">
-  <img src="badges-tools.svg" height="34" alt="Git, GitHub, Adobe, Notion" />
-</p>
-
-<p align="center"><img src="title-signals.svg" width="100%" alt="Signals" /></p>
+<p align="center"><img src="title-connect.gif" width="100%" alt="Connect" /></p>
 
 <p align="center">
-  <img src="radar-skills.svg" width="49%" alt="Skill radar" />
-  <img src="radar-languages.svg" width="49%" alt="Language stack" />
-</p>
-
-<p align="center"><img src="title-connect.svg" width="100%" alt="Connect" /></p>
-
-<p align="center">
-  <a href="https://instagram.com/felipegtz23"><img src="badge-instagram.svg" height="34" alt="Instagram" /></a>
-  <a href="mailto:andresgutierrezdeveloper@gmail.com"><img src="badge-gmail.svg" height="34" alt="Gmail" /></a>
-</p>
-
-<p align="center">
-  <img height="170" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJjODAzbGpoZWVpcXZzamowOHAxbTI0cmxpNG90ejF4anRsaW0xYiZlcD15MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11KzOet1ElBDz2/giphy.gif" alt="Cowboy Bebop" />
+  <a href="https://instagram.com/felipegtz23"><img src="instagram.gif" height="44" alt="Instagram" /></a>
+  &nbsp;
+  <a href="mailto:andresgutierrezdeveloper@gmail.com"><img src="email.gif" height="44" alt="Email" /></a>
 </p>
