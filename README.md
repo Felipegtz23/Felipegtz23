@@ -10,6 +10,5 @@
 
 <p align="center"><img src="title-connect.svg" alt="Connect"></p>
 
-<p align="center"><img src="title-beyond.svg" alt="Beyond The Code"></p>
 
 <p align="center"><img height="170" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJjODAzbGpoZWVpcXZzamowOHAxbTI0cmxpNG90ejF4anRsaW0xYiZlcD15MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11KzOet1ElBDz2/giphy.gif" alt="Cowboy Bebop"></p>
