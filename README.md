@@ -14,6 +14,5 @@
 
 <p align="center"><img src="badge-gmail.svg" alt="Gmail"> <img src="badge-instagram.svg" alt="Instagram"></p>
 
-<p align="center"><img src="title-beyond.svg" alt="Beyond The Code"></p>
 
 <p align="center"><img height="170" src="cowboy.gif" alt="Cowboy Bebop"></p>
