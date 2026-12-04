@@ -1,3 +1,7 @@
+
+
+
+
 <div align="center">
 
 
@@ -210,5 +214,5 @@
 
 
 
-todo se desordeno, nuevamente a este. unicamente no quiero ver las tablas pero mantener estrictamente la distribucion
+
 
