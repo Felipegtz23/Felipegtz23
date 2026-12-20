@@ -1,4 +1,4 @@
-<div align="center"><img src="profile.gif" alt="Andres Gutierrez · profile" width="100%"></div>
+<div align="center"><img src="profile_4.gif" alt="Andres Gutierrez · profile" width="100%"></div>
 
 <p align="center"><img src="title-stack.svg" alt="Stack"></p>
 
@@ -8,7 +8,7 @@
 
 <p align="center"><img src="title-signals.svg" alt="Signals"></p>
 
-<p align="center"><img src="skills.gif" width="48%" alt="Skill radar"> <img src="languages.gif" width="48%" alt="Language stack"></p>
+<p align="center"><img src="skills_4.gif" width="48%" alt="Skill radar"> <img src="languages_4.gif" width="48%" alt="Language stack"></p>
 
 <p align="center"><img src="title-connect.svg" alt="Connect"></p>
 
